@@ -1,0 +1,21 @@
+{
+  "dataset": "movielens",
+  "records": 172090,
+  "users": 1000,
+  "items": 3458,
+  "logical_pairs": 172090,
+  "source_hashes": {
+    "movies.dat": "0140fc2356357c1a851d0f52e893a1e4d3696df632c4141cea8d5bc3d621f0b9",
+    "ratings.dat": "506d64ca44484487c11dc2d9a28de5c54948213e6b96285e298afe28d6ea4e0f"
+  },
+  "registry_sha256": "9e9f76d8282272757bf8f39c1708aa893485c1d26362fe75c1de8df7492597b0",
+  "sampling": {
+    "path": "data/ml-1m",
+    "max_users": 1000,
+    "max_items": 4000,
+    "min_interactions": 12
+  },
+  "split_policy": "stable owner-item group hash 80/10/10; parallel records share split",
+  "scope": "complete within declared sampled application graph, not full source-service data",
+  "metadata": "public item descriptors only; no review text or user profile names retained"
+}

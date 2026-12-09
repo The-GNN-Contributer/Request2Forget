@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "scientific_modules": {
+    "__init__.py": "756ec073429195c4fd659c576ee57f2afbac5111f5e364e9c8fbb68425b67eea",
+    "__main__.py": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3",
+    "annotation.py": "c5bc7aed56dc1b885578a331b8022258fcf2c548f0cb16dbb566a2d0e87da4a9",
+    "annotation_ui.py": "c354f855645c6ca180a5f47d2e26714e8967896296cbf797caa022a9b3f91b40",
+    "audit.py": "b448d19ad4aee5903155140950969d06a1f7ab1603de1c1907e8b7fb8b28082c",
+    "cli.py": "5602f95afb3cb20486f7c577dfe035467691b2ba37e307b8cc62a207f06ee5c2",
+    "common.py": "1da2c4d23e4e16bf0bb598e1626aea51c3138e81d5642495f3311c46d1321447",
+    "contract.py": "76a769fb9b28c9df4278530e2eb9037cc77ff07d99c146e2276df51d3a46b3e6",
+    "data.py": "7463f9414b10fad2f1dbdc0cb37a5adba663b77518aac6bcf7921f995d5da9ef",
+    "generate.py": "c645ec899a5b90499c254dfe03fc1cc5fe941d0d587d41250414b569e791edce",
+    "graph.py": "dd5303d8100ed4a226c4af691e88797bb20d654576f27f3f4497ec90aa1741b6",
+    "llm.py": "295105fe0d39c5f29a1b807f6f73e64ad6b5db15111cc0e41d6b37b009ecdd82",
+    "metrics.py": "82f26c8eb72b9f0a8564ef6c9bb1e52b41b8ff70200826d258693e68cecc955b",
+    "prompts.py": "bed25d5a1eb27c1544817f4228a6c274e2dbd922522c35b6c1d20f9e41fc79f8",
+    "report.py": "9672d4d10efff1c6b019b620ce605f572ec84e490288892cd3ce127a0eadf12b",
+    "resolve.py": "63917f66a415394287afdb09a26d5089e2a32ac02fa8c4a7eb57bb10464ea6ca",
+    "runtime_checks.py": "de5fbbbd2a46cfd235459381b1972773b816f39ce84fbc34e2268b442686adbf",
+    "scenarios.py": "68780a206a8da209e52543c6269707fa364b035cfd690f8e7fc925c47839c0b1",
+    "semantics.py": "3d05a788f23159c34c402476f9230a379ce14ccaf42679ccce2c83cb7fe382b0",
+    "tuning.py": "a981438f8ba862391f26efcc38b9d362f9e1a6ed01c2951b4d7fdfd58e4407fe",
+    "unlearning.py": "f6cfe070dc50ec61a342b7f43254b07b51280de44e69302b4eef6ed22ff5fbac",
+    "upstream.py": "d681e77c371be949862e1118c98951fc61d0605f508f346370ca8ab693808efe",
+    "upstream_trainers.py": "98a98906c147dfef83aa62ad573cc88e83c0c08f08e999dbaacd2706e818e607",
+    "validation.py": "4d704ae65a52ea769750f231ae69f1fd93f78a0b86b2a95d3213f42a882d1ab6"
+  },
+  "batch_driver_sha256": "a02694d91d199723d75b7576b800ea26927759399b6d877df39eb102b0bb812e",
+  "optimization_manifest_sha256": "586e3dfe87c1d199ab01333bc0f0274299bbb6b5eb10dc2f20517ad784a89d9c",
+  "optimization_function_hash_format": "SHA256 of UTF-8 source after universal-newline decoding and strip()",
+  "upstream_locks": {
+    "sources.lock.json": "6bf0073e7eb75a21ccafa2a79860a012f4180f364c64e9494cb23c9c228503c5",
+    "models.lock.json": "045093ca262bf0db21d84ee1ad5d537035b3d5e5eeda95d946d93b289f64d8cd"
+  },
+  "namespace_migration_sha256": "848d0ad1521eb419c1266e0a85672a66a419db7d54153b0dc5432847cc3995e7"
+}

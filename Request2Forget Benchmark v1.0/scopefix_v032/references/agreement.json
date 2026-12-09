@@ -1,0 +1,60 @@
+{
+  "n": 300,
+  "exact_semantic_agreement": 0.7766666666666666,
+  "fields": {
+    "status": {
+      "agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "operation": {
+      "agreement": 1.0,
+      "cohen_kappa": null
+    },
+    "owner": {
+      "agreement": 0.9733333333333334,
+      "cohen_kappa": 0.4167679222357229
+    },
+    "items": {
+      "agreement": 0.8833333333333333,
+      "cohen_kappa": 0.7199775982078567
+    },
+    "exclude_items": {
+      "agreement": 0.9066666666666666,
+      "cohen_kappa": 0.3732278764363528
+    },
+    "date_from": {
+      "agreement": 0.9633333333333334,
+      "cohen_kappa": 0.9396775490805396
+    },
+    "date_to": {
+      "agreement": 0.94,
+      "cohen_kappa": 0.8984714309887755
+    },
+    "rating_min": {
+      "agreement": 0.9933333333333333,
+      "cohen_kappa": 0.9521683673469388
+    },
+    "rating_max": {
+      "agreement": 0.9933333333333333,
+      "cohen_kappa": 0.9523582658408766
+    },
+    "category": {
+      "agreement": 0.9866666666666667,
+      "cohen_kappa": 0.9591085667552648
+    },
+    "quantity": {
+      "agreement": 0.9933333333333333,
+      "cohen_kappa": 0.0
+    },
+    "preserve_account": {
+      "agreement": 0.9833333333333333,
+      "cohen_kappa": 0.956135220493625
+    },
+    "preserve_items": {
+      "agreement": 0.9833333333333333,
+      "cohen_kappa": 0.9557522123893806
+    }
+  },
+  "conflicts": 67,
+  "computed_before_adjudication": true
+}

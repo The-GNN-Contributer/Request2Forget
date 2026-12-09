@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "scientific_configuration": {
+    "seed": 1729,
+    "device": "cuda",
+    "paper_mode": true,
+    "models": {
+      "qwen": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "main",
+        "thinking": false,
+        "temperature": 0.7,
+        "top_p": 0.8
+      },
+      "mistral": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "main",
+        "temperature": 0.7,
+        "top_p": 0.9
+      }
+    },
+    "llm": {
+      "quantization": "4bit",
+      "max_input_tokens": 12000,
+      "max_new_tokens": 768,
+      "batch_size": 1,
+      "interpreter_temperature": 0.0,
+      "embedding_model": "BAAI/bge-small-en-v1.5",
+      "embedding_revision": "main",
+      "entity_candidates": 30,
+      "release_between_stages": true
+    },
+    "datasets": {
+      "movielens": {
+        "max_users": 1000,
+        "max_items": 4000,
+        "min_interactions": 12
+      },
+      "yelp": {
+        "max_users": 1000,
+        "max_items": 4000,
+        "min_interactions": 12
+      }
+    },
+    "scenarios": {
+      "total_per_dataset": 1000,
+      "development_per_dataset": 200,
+      "families": [
+        "all",
+        "year",
+        "item",
+        "item_year",
+        "interval",
+        "exclude_item",
+        "category",
+        "rating"
+      ],
+      "min_targets": 1
+    },
+    "annotation": {
+      "families_per_dataset": 30,
+      "variant_count": 5,
+      "reviewers": [
+        "A",
+        "B"
+      ]
+    },
+    "resolution": {
+      "systems": [
+        "text2forget",
+        "sql",
+        "scope",
+        "scope_unchecked"
+      ],
+      "sql_vm_steps": 5000000,
+      "validation_evidence": true
+    },
+    "audit": {
+      "families_per_dataset": 100,
+      "distractor_count": 20
+    },
+    "unlearning": {
+      "cases_per_dataset": 30,
+      "backbones": [
+        "gcn",
+        "gat"
+      ],
+      "methods": [
+        "retrain",
+        "utu",
+        "gnndelete",
+        "d2dgn_embed",
+        "inpo"
+      ],
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "feature_dim": 64,
+      "hidden_dim": 64,
+      "embedding_dim": 32,
+      "original_epochs": 200,
+      "unlearning_epochs": 100,
+      "lr": 0.001,
+      "unlearning_lr": 0.001,
+      "weight_decay": 0.0005,
+      "alpha": 0.5,
+      "graph_backend": "upstream_pyg",
+      "inference_graph": "retained",
+      "training_negative_ratio": 1,
+      "evaluation_negatives": 20000,
+      "shadow_attack": true,
+      "shadow_epochs": 100,
+      "upstream_portability_patches": true,
+      "inpo_nonfinite_policy": "fail"
+    },
+    "statistics": {
+      "bootstrap_samples": 1000
+    },
+    "tuning": {
+      "enabled": true,
+      "scenarios_per_dataset": 4,
+      "learning_rates": [
+        0.0001,
+        0.001
+      ],
+      "epochs": [
+        100,
+        300
+      ],
+      "score": "validation_utility_gap_plus_forget_score_gap"
+    }
+  },
+  "datasets": {
+    "movielens": {
+      "records": 172090,
+      "users": 1000,
+      "items": 3458,
+      "logical_pairs": 172090,
+      "source_hashes": {
+        "movies.dat": "0140fc2356357c1a851d0f52e893a1e4d3696df632c4141cea8d5bc3d621f0b9",
+        "ratings.dat": "506d64ca44484487c11dc2d9a28de5c54948213e6b96285e298afe28d6ea4e0f"
+      },
+      "registry_sha256": "9e9f76d8282272757bf8f39c1708aa893485c1d26362fe75c1de8df7492597b0",
+      "sampling": {
+        "max_users": 1000,
+        "max_items": 4000,
+        "min_interactions": 12
+      }
+    },
+    "yelp": {
+      "records": 6304,
+      "users": 965,
+      "items": 4000,
+      "logical_pairs": 5922,
+      "source_hashes": {
+        "yelp_academic_dataset_business.json": "392280627d83ecdcbff8006bba5db289f8436ef147d5a103b1ace5b54186727f",
+        "yelp_academic_dataset_review.json": "a4edc050d14eec25373a75e7ee211d42f49f14f47230837d8c7849eb9c5f2f96"
+      },
+      "registry_sha256": "0d4f344ba1e7c85b293fe988d99965fcc376b1dcf2860371626fb41c4642aa72",
+      "sampling": {
+        "max_users": 1000,
+        "max_items": 4000,
+        "min_interactions": 12
+      }
+    }
+  },
+  "selected_parameters_file": "protocol/tuning/selected.json",
+  "selected_parameters_sha256": "c7f0ed16f4054a531fc293e232099be33a1fef35cba68d5245ac32c6bfbe1e09",
+  "purpose": "Reuse the paper-selected hyperparameters for a graph reconstructed from the same source files and sampling protocol.",
+  "registry_validation": "The local registry must match its own prepared manifest; source hashes and sampling establish the paper graph construction. Archived registry byte hashes are retained for comparison; line endings can differ across operating systems.",
+  "upstream_sources": {
+    "text2forget": {
+      "commit": "aaa2bbcf11d3d727d713e78badb06bcd3d21c031",
+      "files": {
+        "request_gen.py": "e81b478c4e34a7d549eccccc16912f7e577e9feeecd4a6143755c722dad45c05"
+      }
+    },
+    "gnndelete": {
+      "commit": "d5a79daca22d239745d80048e8a5083b031410b5",
+      "files": {
+        "framework/models/gcn.py": "298d013e36094d3af97873e77fc8dc69be628e04de290939d314d6842b5b5f1e",
+        "framework/models/gat.py": "8a2e195ed92a78565ec3014f571c72facd7e9e104e774365260aa620fe961b54",
+        "framework/models/deletion.py": "7f5a32fbb6eb0948946467a7db529419d340d6d51de34c9fa6f86dc694708b4c",
+        "framework/trainer/gnndelete_nodeemb.py": "e10558bc4dbcb9ab2b16a5f9c4530c84f2c0c4eead2217c19ba856c99b52433c"
+      }
+    },
+    "inpo": {
+      "commit": "9c111a62de42f03a8537e79e96f2f5d57a43ab5c",
+      "files": {
+        "framework/models/gcn.py": "cc6da85e468b68b835a525cb990115f63903fb66cbee99238c6e553404575e2a",
+        "framework/nora.py": "f4639f72cc3dc8f5edb208ffe44ebe022a45af3bfc0fc282d829df3548675d74",
+        "framework/trainer/NPO.py": "9da7f647af5ba7516f59d3161832b2e57b1859ea44d5fb5794f226ebd3e340a9"
+      }
+    },
+    "d2dgn": {
+      "commit": "32ef80d0e52f9284cd03a8a69c4371816b15f727",
+      "files": {
+        "framework/trainer/bad_teacher_embed.py": "6b5e3196dca00ed30a09c810c759e94578b235407111eace551cf91af6ab3802"
+      }
+    },
+    "synthet2c": {
+      "commit": "9c4db5d609f2f70aa32d22f599cc657356b35dec",
+      "files": {
+        "SyntheT2C/src/p1_llm_based_prompting_pipeline.py": "8ae72d1aff15fdb634b99dba89754dcd15f6620e30fc8f0e1fde7bc5965c6118"
+      }
+    }
+  },
+  "model_revisions": {
+    "qwen": {
+      "id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "mistral": {
+      "id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+    },
+    "embedding": {
+      "id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "n": 300,
+  "whole_object_agreements": 233,
+  "conflicts": 67,
+  "reviewed": 62,
+  "changed": 33,
+  "original_and_final_status_counts": {
+    "old": {
+      "verified": 291,
+      "ambiguous_or_unsupported": 9
+    },
+    "final": {
+      "verified": 280,
+      "ambiguous_or_unsupported": 20
+    }
+  },
+  "hashes": {
+    "pre_reference": "c5891a0529dc9e719030e726e4a1be5c5145632e3cfff714d34bf41eabf7579a",
+    "final_reference": "a70699a84b7401bbb71c71634c9c451f40945835e0abbe6426556f88e40732cd",
+    "review_labels": "57fff86dbdba681e1f1c8b8494b25056b0c73835cb67f81d5c499b98fb25c19c",
+    "tuning": "c7f0ed16f4054a531fc293e232099be33a1fef35cba68d5245ac32c6bfbe1e09"
+  },
+  "selected_downstream": 59,
+  "old_empty_executable_transitions": {
+    "n": 17,
+    "became_nonempty_executable": 16,
+    "became_unresolved": 1,
+    "remained_empty_executable": 0
+  },
+  "reference_version": "scopefix_v032",
+  "revision_fields": {
+    "owner": 3,
+    "items": 14,
+    "status": 9,
+    "category": 1,
+    "exclude_items": 5,
+    "date_to": 1
+  },
+  "notes": "Counts and hashes describe the recorded reference version. Original field statistics use the separate A/B submissions before adjudication."
+}

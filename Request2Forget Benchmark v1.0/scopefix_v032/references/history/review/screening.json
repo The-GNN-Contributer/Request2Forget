@@ -1,0 +1,9 @@
+{
+  "checked": 300,
+  "flagged": 62,
+  "by_dataset": {
+    "movielens": 32,
+    "yelp": 30
+  },
+  "policy": "All 300 labels screened using request wording and public catalog, NOT hidden generation intent; flags are not automatic errors."
+}

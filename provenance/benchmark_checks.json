@@ -1,0 +1,60 @@
+{
+  "status": "verified",
+  "benchmark": "benchmark/",
+  "version": "scopefix_v032",
+  "manifest_sha256": "e0c6dbe6db866aeb8ca9e48988aac5d5fd4e8add65a0360a32cf564e1dfb677e",
+  "verified_payload_files": 33,
+  "requests": 10000,
+  "construction_scenarios": 2000,
+  "human_references": 300,
+  "reference_status_counts": {
+    "verified": 280,
+    "ambiguous_or_unsupported": 20
+  },
+  "individual_cases": 59,
+  "datasets": {
+    "movielens": {
+      "requests": 5000,
+      "construction_scenarios": 1000,
+      "scenario_splits": {
+        "development": 200,
+        "test": 800
+      },
+      "individual_cases": 29
+    },
+    "yelp": {
+      "requests": 5000,
+      "construction_scenarios": 1000,
+      "scenario_splits": {
+        "development": 200,
+        "test": 800
+      },
+      "individual_cases": 30
+    }
+  },
+  "batches": {
+    "fractions": {
+      "definitions": 18,
+      "skipped_budgets": 6,
+      "expected_downstream_rows": 35073
+    },
+    "counts": {
+      "definitions": 42,
+      "skipped_budgets": 0,
+      "expected_downstream_rows": 80631
+    }
+  },
+  "numerical_result_files": 0,
+  "checks": {
+    "file_checksums": true,
+    "inventory": true,
+    "request_scenario_joins": true,
+    "human_reference_joins": true,
+    "individual_target_sets": true,
+    "batch_request_joins": true,
+    "reference_history": true
+  },
+  "validation_scope": "released files, recorded checksums, and structural joins",
+  "raw_provider_records_checked": false,
+  "model_execution_performed": false
+}

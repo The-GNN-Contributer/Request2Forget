@@ -1,0 +1,12 @@
+request2forget/*.py -text
+upstream/*.lock.json -text
+protocol/tuning/selected.json -text
+provenance/scientific_code.lock.json -text
+provenance/release_code.lock.json -text
+provenance/namespace_migration.json -text
+provenance/runtime_support.json -text
+benchmark/** -text
+*.md text eol=lf
+*.yaml text eol=lf
+scripts/batch_unlearning.py -text
+provenance/performance_set_hoist_v1/** -text

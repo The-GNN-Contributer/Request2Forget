@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "change": "Construct set(remove_ids) once per retraining call, not once per training record.",
+  "original_graph_sha256": "dd5303d8100ed4a226c4af691e88797bb20d654576f27f3f4497ec90aa1741b6",
+  "launcher_sha256": "47e2aa19e702fc285102350bc867b1996897bd0409721688b00f754ed1b673f7",
+  "original_function_sha256": "4407ed01ddad380f27bf6c29f32ab69364ac128b037b94352781a7d0e57cd6a3",
+  "optimized_function_sha256": "5e7654a06f88411b1f0bafc704f19ea75b12ea55b8e8b1e0a02d103bd7247bd1",
+  "implementation": "Runtime-only function replacement with original globals; files and core locks unchanged.",
+  "scientific_policy": "Same retained-index order, random seeds, loss, optimizer, model, epochs and evaluation.",
+  "cache_policy": "Existing scientific keys retained; identical completed jobs/updates reused.",
+  "timing_policy": "Old cached timings describe the old code; new timings use this host optimization. Do not pool as an efficiency benchmark.",
+  "validation_boundary": "CPU numerical equivalence tested; no GPU speedup or bitwise cross-device reproducibility guaranteed."
+}

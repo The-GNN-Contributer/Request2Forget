@@ -1,0 +1,52 @@
+{
+  "movielens|gcn|gnndelete": {
+    "epochs": 300,
+    "lr": 0.0001,
+    "development_score": 0.1899465358729377
+  },
+  "movielens|gcn|d2dgn_embed": {
+    "epochs": 100,
+    "lr": 0.0001,
+    "development_score": 0.22176968180546636
+  },
+  "movielens|gcn|inpo": {
+    "epochs": 100,
+    "lr": 0.0001,
+    "development_score": 0.0689539469428419
+  },
+  "movielens|gat|gnndelete": {
+    "epochs": 300,
+    "lr": 0.001,
+    "development_score": 0.03424007470697793
+  },
+  "movielens|gat|d2dgn_embed": {
+    "epochs": 100,
+    "lr": 0.0001,
+    "development_score": 0.009154377568467542
+  },
+  "yelp|gcn|gnndelete": {
+    "epochs": 300,
+    "lr": 0.001,
+    "development_score": 0.09006173419779978
+  },
+  "yelp|gcn|d2dgn_embed": {
+    "epochs": 100,
+    "lr": 0.0001,
+    "development_score": 0.0794394104217957
+  },
+  "yelp|gcn|inpo": {
+    "epochs": 100,
+    "lr": 0.0001,
+    "development_score": 0.1776217761432064
+  },
+  "yelp|gat|gnndelete": {
+    "epochs": 100,
+    "lr": 0.0001,
+    "development_score": 0.30269135636261424
+  },
+  "yelp|gat|d2dgn_embed": {
+    "epochs": 100,
+    "lr": 0.0001,
+    "development_score": 0.07732420151108689
+  }
+}

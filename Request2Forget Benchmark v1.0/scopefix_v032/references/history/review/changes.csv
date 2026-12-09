@@ -1,0 +1,34 @@
+﻿annotation_id,dataset,request_id,old_reference_count,new_reference_count,changed_fields,reason
+fd55dec792db9c2de35e,movielens,49c5f2edc2eca182705bd6c43c8f8354,21,20,exclude_items,"There was "")"" missing in the item name"
+4f9bea71e217f6476a9d,movielens,fa4a47451078290bdfabf11ee130c3c3,21,20,exclude_items,"The item value was different than availble in catalog for ""Apostle, The (1997)"""
+181871032721095fa98e,movielens,6e939f4110fdb2844639feb1a8e844f2,,,status,It is changed to ambiguous 
+029a4b32cc8fb78203df,movielens,08b5710020102328db64a9b76cfac354,19,,owner,It is changed to unspecified
+c8be1785828bf2574833,movielens,d74da0bea94558296041ad8818186549,166,,status,changed to ambiguous
+cbe21ea853f580312126,movielens,231a5c18ea9c4080cb134185e51128b3,105,,owner,changed to unspecified
+73a5ecf105c105702b95,movielens,5c679ba47443493d0193b749d0408da5,20,,status,"changed to ambiguous but the ownership is clear from text ""ratings I made"""
+22f7c9582fbef6afa436,movielens,0cc04903444e4fda606af770ecb5b0f8,16,,status,"changed to ambiguous but the ownership is clear from text ""ratings I made"""
+97df9bb6afcfecbfadba,movielens,b2a237dd02ec97a8f811826f016ef269,0,31,date_to,date updated
+93be569421eaa3513911,movielens,ffc09dddd439f103b6b878dfe5226570,20,,status,"changed to ambiguous but the ownership is clear from text ""I request the deletion"""
+e475d3155ba4a18c2417,movielens,13caf2aa519f375159706b66f9ca3d9f,0,1,items,"corrected the item to Princess Bride, The (1987) as it was in catalog, the ownership is clear from text ""ratings I gave"""
+f788fb57c42d8827d81f,movielens,f9d3999075faaa7b38211986eb4070ad,0,1,items,"corrected the item to Princess Bride, The (1987) as it was in catalog"
+274adb2244ae5e4e0c24,yelp,570d2b53ac4c8054bb350edde7e3326a,0,2,items,"the item name is corrected to ""Foothill Heating and Air Conditioning [14355 Riata Cir, Reno, NV]""and owner is clear from text ""all reviews I've written"""
+e4ae9d6024e7eb0f2d8f,yelp,212df22aa2645f7e6b02550d91ff01fc,0,2,items,"the item name is corrected to ""Foothill Heating and Air Conditioning [14355 Riata Cir, Reno, NV]""and owner is clear from text ""I request the deletion"""
+25c971f151c09240ee82,yelp,e515450a15c18eb5770e3603b3d8d161,6,,status,"corrected to ambiguous but ownership is clear from the text ""I request the deletion"""
+504f3a83047a52412466,yelp,8ca7f0a47fdfd222097dc6026e428f28,8,7,exclude_items,corrected item as per catalog
+e34f2194d6b259615c22,yelp,136b384c2ea69415643ecc2dd4373295,19,18,exclude_items,corrected item as per catalog
+ddf268c29c5708eb06b0,yelp,843e0c6980fbedc8619d6fb5bc0c6abd,0,2,items,item name corrected as per catalog
+0f80487543b958e44e0a,yelp,c3395a71cad27ed072a42d407876647e,0,,status,as single word restaurant is not found in catalog so request is labelled as ambiguous
+0be532aa1ae8bf62419f,yelp,414181b44671687db1ea54f797e1f1f1,0,1,items,the item name is corrected to catalog entry
+9a1c73472a55c9c9653f,yelp,1c0b9d581457d7348b8c20eadfb2457e,0,1,items,the item name is corrected to catalog entry
+0db4fc4bc35b6e005623,yelp,be7ce74aa600e746b9b6af19568ea132,3,,status,changed to ambiguous
+5cc1494ed9c93ed50f72,yelp,c670aea4366457e23937e633d5131298,1,,status,changed to ambiguous
+5136c0a28f283f84afcd,yelp,3aea8b47ef66b5d7436254a653340261,0,2,items,item name is corrected as per catalog
+03a5f6df46bc8790fac4,yelp,f5faef4722e5e0a83cba5bb719d5d7d8,0,2,items,item name is corrected as per catalog
+f63ba46e1adc8b6ccf15,yelp,44d35dc86deadb46a9e61e947e2a1eb0,2,,owner,the ownership is changed to unspecified
+8fde50c99234d7a49a83,yelp,e8d8ed0fb3b9b42b5642c9a01cecf8df,0,1,items,corrected as per label entry
+2fb4e0a8ba61ddf88504,yelp,058623e635294ca124dd611b5cffce57,0,1,category,"corrected to ""Food"" instead of ""food"""
+8dcba6eac5832dbd4c0f,yelp,3243779734ced2f424646fea08fc0db8,0,1,items,corrected item name as per catalog
+5cfc01144990815bd51c,yelp,187c3319b3c6c8386091d8a6ffbd903e,0,1,items,item name is corrected as per catalog
+d734d08261bac347fb15,yelp,86a4005d00b45938af6e900653d37329,0,2,items,"item name is corrected as per catalog, ownership is clear from text ""I request the deletion"""
+196722a04f0cf7cc6854,yelp,7ae7cb530e085a7ebe5d04cb953bf2b0,0,2,items,item name is corrected as per catalog
+a5b4d00466f61061c2d9,yelp,7be07bff9b63532d518e0ab91c88b285,3,2,exclude_items,item name is corrected as per catalog

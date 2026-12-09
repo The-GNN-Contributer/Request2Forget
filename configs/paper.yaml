@@ -1,0 +1,113 @@
+# Configure local dataset and output paths with scripts/configure_run.py.
+run_dir: runs/reproduction_scopefix_v032
+seed: 1729
+device: cuda
+paper_mode: true
+upstream_dir: upstream
+models:
+  qwen:
+    id: Qwen/Qwen3-8B
+    revision: main
+    thinking: false
+    temperature: 0.7
+    top_p: 0.8
+  mistral:
+    id: mistralai/Mistral-Nemo-Instruct-2407
+    revision: main
+    temperature: 0.7
+    top_p: 0.9
+llm:
+  quantization: 4bit
+  max_input_tokens: 12000
+  max_new_tokens: 768
+  batch_size: 1
+  interpreter_temperature: 0.0
+  embedding_model: BAAI/bge-small-en-v1.5
+  embedding_revision: main
+  entity_candidates: 30
+  release_between_stages: true
+datasets:
+  movielens:
+    path: data/ml-1m
+    max_users: 1000
+    max_items: 4000
+    min_interactions: 12
+  yelp:
+    path: ${YELP_DIR}
+    max_users: 1000
+    max_items: 4000
+    min_interactions: 12
+scenarios:
+  total_per_dataset: 1000
+  development_per_dataset: 200
+  families:
+  - all
+  - year
+  - item
+  - item_year
+  - interval
+  - exclude_item
+  - category
+  - rating
+  min_targets: 1
+annotation:
+  families_per_dataset: 30
+  variant_count: 5
+  reviewers:
+  - A
+  - B
+resolution:
+  systems:
+  - text2forget
+  - sql
+  - scope
+  - scope_unchecked
+  sql_vm_steps: 5000000
+  validation_evidence: true
+audit:
+  families_per_dataset: 100
+  distractor_count: 20
+unlearning:
+  cases_per_dataset: 30
+  backbones:
+  - gcn
+  - gat
+  methods:
+  - retrain
+  - utu
+  - gnndelete
+  - d2dgn_embed
+  - inpo
+  seeds:
+  - 11
+  - 23
+  - 47
+  feature_dim: 64
+  hidden_dim: 64
+  embedding_dim: 32
+  original_epochs: 200
+  unlearning_epochs: 100
+  lr: 0.001
+  unlearning_lr: 0.001
+  weight_decay: 0.0005
+  alpha: 0.5
+  graph_backend: upstream_pyg
+  inference_graph: retained
+  training_negative_ratio: 1
+  evaluation_negatives: 20000
+  shadow_attack: true
+  shadow_epochs: 100
+  upstream_portability_patches: true
+  inpo_nonfinite_policy: fail
+statistics:
+  bootstrap_samples: 1000
+tuning:
+  enabled: true
+  scenarios_per_dataset: 4
+  learning_rates:
+  - 0.0001
+  - 0.001
+  epochs:
+  - 100
+  - 300
+  score: validation_utility_gap_plus_forget_score_gap

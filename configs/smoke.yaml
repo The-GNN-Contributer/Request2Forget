@@ -1,0 +1,36 @@
+run_dir: runs/SMOKE_NOT_RESEARCH
+seed: 1729
+device: cpu
+paper_mode: false
+upstream_dir: upstream
+models: {}
+llm: {entity_candidates: 30}
+datasets:
+  demo: {path: '', max_users: 12, max_items: 16, min_interactions: 1}
+scenarios:
+  total_per_dataset: 30
+  development_per_dataset: 10
+  families: [all, year, item, item_year, interval, exclude_item, category, rating]
+  min_targets: 1
+annotation: {families_per_dataset: 3, variant_count: 1, reviewers: [A, B]}
+resolution: {systems: [controlled], sql_vm_steps: 5000000, validation_evidence: true}
+audit: {families_per_dataset: 3, distractor_count: 3}
+unlearning:
+  cases_per_dataset: 2
+  backbones: [gcn]
+  methods: [retrain, utu]
+  seeds: [11]
+  feature_dim: 12
+  hidden_dim: 12
+  embedding_dim: 8
+  original_epochs: 3
+  unlearning_epochs: 2
+  lr: 0.01
+  unlearning_lr: 0.01
+  weight_decay: 0.0005
+  graph_backend: native_smoke
+  evaluation_negatives: 100
+  shadow_attack: true
+  shadow_epochs: 3
+  inpo_nonfinite_policy: fail
+statistics: {bootstrap_samples: 100}

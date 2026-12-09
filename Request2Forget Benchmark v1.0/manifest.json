@@ -1,0 +1,752 @@
+{
+  "schema": "request2forget.frozen_benchmark_export.v1",
+  "version": "scopefix_v032",
+  "counts": {
+    "requests": 10000,
+    "construction_scenarios": 2000,
+    "human_references": 300,
+    "individual_cases": 59,
+    "batch_definitions": {
+      "fractions": 18,
+      "counts": 42
+    },
+    "numerical_result_files": 0
+  },
+  "validation": "structural joins, counts, recorded reference/case hashes and stable source bytes",
+  "record_identity": "Application record IDs require reconstruction of the matching registries; raw provider records are excluded.",
+  "excluded": [
+    "provider datasets",
+    "model weights",
+    "checkpoints",
+    "raw resolver predictions",
+    "cached LLM responses",
+    "individual job directories"
+  ],
+  "files": [
+    {
+      "path": "scopefix_v032/requests/movielens.jsonl",
+      "bytes": 2844569,
+      "sha256": "e6ecb638ab23423a6fa28d77d59466194107819789df6a584d4ef598dd971d79",
+      "source": "generation/movielens/requests.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/construction/movielens.jsonl",
+      "bytes": 1711439,
+      "sha256": "6341fff1dd971152e22c96458a5347f810925b53150bcaaf933513e21efb0e93",
+      "source": "private/movielens/scenarios.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/registries/movielens/manifest.json",
+      "bytes": 816,
+      "sha256": "7597b85ba294cc589d31975f345f7f0cc407f6aa99da6d198b7609c561d8fb8c",
+      "source": "data/movielens/manifest.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/registries/movielens/item_catalog.json",
+      "bytes": 107573,
+      "sha256": "776dfcfdff2daac9e72a197bdcdbb4cb1d2e2daee8c63b6d9930ddfd98e06e6a",
+      "source": "annotation/catalogs/movielens.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/evaluation/individual/movielens.json",
+      "bytes": 47557,
+      "sha256": "6a7ee6169f068b706e731c07b2dc03392168e776e68b460f563bfa7343ae1791",
+      "source": "unlearning/movielens/case_selection.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/requests/yelp.jsonl",
+      "bytes": 3012068,
+      "sha256": "0c4723892663013f21dcfecc1f0bcec619bdd4c2af36ee60ef660da83208b9e2",
+      "source": "generation/yelp/requests.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/construction/yelp.jsonl",
+      "bytes": 651807,
+      "sha256": "65fdcfc8845cd54f94fe84499565fde57bdadc6dc8dba5fa51b61cab8fa33a80",
+      "source": "private/yelp/scenarios.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/registries/yelp/manifest.json",
+      "bytes": 861,
+      "sha256": "840c044d5a1ffd93f64ba82fcb940181cd70ac047c459ea1a45960c7fe5fcb4c",
+      "source": "data/yelp/manifest.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/registries/yelp/item_catalog.json",
+      "bytes": 245398,
+      "sha256": "29b00631a6c082ccb96ef388f79288304840abef07401a12e17645d0f2e9c5bf",
+      "source": "annotation/catalogs/yelp.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/evaluation/individual/yelp.json",
+      "bytes": 31674,
+      "sha256": "640b4e27547154c86a324f03b8626bc08e34267444f6c1c63e978707294ef7ff",
+      "source": "unlearning/yelp/case_selection.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/human.jsonl",
+      "bytes": 290751,
+      "sha256": "a70699a84b7401bbb71c71634c9c451f40945835e0abbe6426556f88e40732cd",
+      "source": "annotation/gold.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/annotation_key.jsonl",
+      "bytes": 49650,
+      "sha256": "2c35f4615f7656dfa8c893c125ede5d2d3e828274b05a05e7177a193e13397ce",
+      "source": "private/annotation_key.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/agreement.json",
+      "bytes": 1481,
+      "sha256": "f236e1cfd489ce02539d2a4cfb176e487bd4a9a3cb28b3ff46ea160e059df086",
+      "source": "annotation/agreement.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/status.json",
+      "bytes": 258,
+      "sha256": "c4d1aa3b2813e64c43f65c540d86aad6f7d20b550c471081530120e49d421be2",
+      "source": "annotation/status.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/history/before_review.jsonl",
+      "bytes": 269835,
+      "sha256": "c5891a0529dc9e719030e726e4a1be5c5145632e3cfff714d34bf41eabf7579a",
+      "source": "recovery/gold.before_recheck.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/provenance/code.lock.json",
+      "bytes": 2068,
+      "sha256": "e9a8a9d0d0e2c793907d53bfa6f385daaafe169a4ff62d5d378a76b0b295beb5",
+      "source": "code.lock.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/provenance/resources.lock.json",
+      "bytes": 786,
+      "sha256": "d980902884de5c77f459f5584b7cea15fb75cabdbe93f978e88b587704cf5c63",
+      "source": "resources.lock.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/provenance/analysis_inputs.lock.json",
+      "bytes": 176,
+      "sha256": "6989fc5493fc2a8aaf6518e0be240dab9f2b4d2d54c831d8f4cc057c324f3e2f",
+      "source": "unlearning/analysis_inputs.lock.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/provenance/tuning.json",
+      "bytes": 1203,
+      "sha256": "c7f0ed16f4054a531fc293e232099be33a1fef35cba68d5245ac32c6bfbe1e09",
+      "source": "tuning/selected.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/original/A/tasks.jsonl",
+      "bytes": 129560,
+      "sha256": "fde9d660fa78041bce3edfb4046760fdd4d4cc2704a7fc9fb87fbe6c0508fdb1",
+      "source": "annotation/A/tasks.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/original/A/labels.jsonl",
+      "bytes": 109472,
+      "sha256": "b16da0aae57cf785f6e7ec4ffe8080d140341929a7b44bf3a682c9a60f5b1564",
+      "source": "annotation/A/labels.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/original/B/tasks.jsonl",
+      "bytes": 129560,
+      "sha256": "ac237b4d66ae51c6db8ecc368caed519c78c7c63c6a71fc4e02d89f671014dae",
+      "source": "annotation/B/tasks.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/original/B/labels.jsonl",
+      "bytes": 109608,
+      "sha256": "7dd75c3e98226506a5d825627c5e671ff536c44ea1c5764503efbd2b24ffc6cb",
+      "source": "annotation/B/labels.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/original/adjudication/tasks.jsonl",
+      "bytes": 75855,
+      "sha256": "f5564fb0a07071863b7ce002c52b70a80fe752236a2ee6f8d2b5adadb15550a8",
+      "source": "annotation/adjudication/tasks.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/original/adjudication/labels.jsonl",
+      "bytes": 25288,
+      "sha256": "0e4c4cef5662873aacc407fb0578bbb49d5a97ef4a25cfc46df58ddb3eefa984",
+      "source": "annotation/adjudication/labels.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/history/review/tasks.jsonl",
+      "bytes": 52460,
+      "sha256": "9b49298b8b87a2d138c6d3d7c5f3fb255244437f52a468e19a8b4e0ec7025057",
+      "source": "recovery/reference_recheck/tasks.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/history/review/labels.jsonl",
+      "bytes": 35658,
+      "sha256": "57fff86dbdba681e1f1c8b8494b25056b0c73835cb67f81d5c499b98fb25c19c",
+      "source": "recovery/reference_recheck/labels.jsonl",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/history/review/changes.csv",
+      "bytes": 4359,
+      "sha256": "424ad7d77ee47eb27e08b4368ac5e6ca0ef11484cbdbb0f1d808fd3da343c106",
+      "source": "recovery/reference_recheck/changes.csv",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/history/review/screening.json",
+      "bytes": 249,
+      "sha256": "a322362c0eb93e326508ee206cee85117746754dbbc4cb2741cf208bd6ce921a",
+      "source": "recovery/reference_recheck/screening.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/references/history/review/finalized.json",
+      "bytes": 375,
+      "sha256": "8d8223e874c0987a4666d16f0349feeb576b39d7cca2f201747cea5565146977",
+      "source": "recovery/reference_recheck/finalized.json",
+      "transform": "byte copy"
+    },
+    {
+      "path": "scopefix_v032/provenance/experiment.json",
+      "bytes": 2593,
+      "sha256": "7e599b585577e698592b3fe0224f35967da9c7f1a668b95ab734d746c1d5815b",
+      "transform": "documented compact projection"
+    },
+    {
+      "path": "scopefix_v032/evaluation/batches/fractions.json",
+      "bytes": 14583672,
+      "sha256": "984c45aadacc14374ba5a4ed70a38e8946cc46663718e0055c4ca541768805be",
+      "transform": "documented compact projection; schema namespace updated to request2forget"
+    },
+    {
+      "path": "scopefix_v032/evaluation/batches/counts.json",
+      "bytes": 18832315,
+      "sha256": "c84b9399bb790477fd0695d1cd27c985d3353169b03cf4524b8c7fa146a529af",
+      "transform": "documented compact projection; schema namespace updated to request2forget"
+    }
+  ],
+  "sources": [
+    {
+      "path": "annotation/A/labels.jsonl",
+      "sha256": "b16da0aae57cf785f6e7ec4ffe8080d140341929a7b44bf3a682c9a60f5b1564",
+      "bytes": 109472
+    },
+    {
+      "path": "annotation/A/tasks.jsonl",
+      "sha256": "fde9d660fa78041bce3edfb4046760fdd4d4cc2704a7fc9fb87fbe6c0508fdb1",
+      "bytes": 129560
+    },
+    {
+      "path": "annotation/B/labels.jsonl",
+      "sha256": "7dd75c3e98226506a5d825627c5e671ff536c44ea1c5764503efbd2b24ffc6cb",
+      "bytes": 109608
+    },
+    {
+      "path": "annotation/B/tasks.jsonl",
+      "sha256": "ac237b4d66ae51c6db8ecc368caed519c78c7c63c6a71fc4e02d89f671014dae",
+      "bytes": 129560
+    },
+    {
+      "path": "annotation/adjudication/labels.jsonl",
+      "sha256": "0e4c4cef5662873aacc407fb0578bbb49d5a97ef4a25cfc46df58ddb3eefa984",
+      "bytes": 25288
+    },
+    {
+      "path": "annotation/adjudication/tasks.jsonl",
+      "sha256": "f5564fb0a07071863b7ce002c52b70a80fe752236a2ee6f8d2b5adadb15550a8",
+      "bytes": 75855
+    },
+    {
+      "path": "annotation/agreement.json",
+      "sha256": "f236e1cfd489ce02539d2a4cfb176e487bd4a9a3cb28b3ff46ea160e059df086",
+      "bytes": 1481
+    },
+    {
+      "path": "annotation/catalogs/movielens.json",
+      "sha256": "776dfcfdff2daac9e72a197bdcdbb4cb1d2e2daee8c63b6d9930ddfd98e06e6a",
+      "bytes": 107573
+    },
+    {
+      "path": "annotation/catalogs/yelp.json",
+      "sha256": "29b00631a6c082ccb96ef388f79288304840abef07401a12e17645d0f2e9c5bf",
+      "bytes": 245398
+    },
+    {
+      "path": "annotation/gold.jsonl",
+      "sha256": "a70699a84b7401bbb71c71634c9c451f40945835e0abbe6426556f88e40732cd",
+      "bytes": 290751
+    },
+    {
+      "path": "annotation/status.json",
+      "sha256": "c4d1aa3b2813e64c43f65c540d86aad6f7d20b550c471081530120e49d421be2",
+      "bytes": 258
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/0593b5e1194876476e264e109bbcf41b.json",
+      "sha256": "dab8bb920c8856b3564dd30b869457b1f4bdb1d680ed8e94673c57ef4cd3b08f",
+      "bytes": 71719
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/0742432dbe7c01b506702156be8c28d5.json",
+      "sha256": "0491282a6f099b8e831b349061de1c8a4f9f861e35a1a17e15696b4f9c14c1e0",
+      "bytes": 36125134
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/0affd4b255b8c2b347d0a445ab5e9ebc.json",
+      "sha256": "e821ba20ec67796275a4b2ed2542ca225401cb7da4e21847de75e429bab6bfc5",
+      "bytes": 7897824
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/133d2515719b11d09414d185ecb72a20.json",
+      "sha256": "cec5f60a00c6f6c5a083300e4b33cbab0ab494d703d97c21622e5868e2773cd7",
+      "bytes": 166271
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/15a9d3c0d60d8c2e7bf75a8784612df5.json",
+      "sha256": "2b38ffd301f4e2b006f8279025855b56c231c0f63b0bb746ccd5bcbc473a23b4",
+      "bytes": 37659545
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/16096bef64e7573bfe834d12e565ff7a.json",
+      "sha256": "55e8cb05176a318572a7890e1d0d8be31f870c41710bf11e13feec43bff5635e",
+      "bytes": 52046670
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/290dd93cf1e73026f78ed89c8b5ea59a.json",
+      "sha256": "19586f5760779ca766853b86db0a9d116937b7ba43666754215cfc5cc0973159",
+      "bytes": 93315
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/3323f2abc68e4adaf594f13ce73ad0a8.json",
+      "sha256": "1e56713f1caa114434513ce5a24601cf54c260411b14b70d231b807d2ca261cd",
+      "bytes": 3548027
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/35426105ac132c365069f89c9c3ff3c1.json",
+      "sha256": "94d5edab73be7b7df828761babce70b6f74b3031391ef48e5f0e9f91f4a487ad",
+      "bytes": 896559
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/3d466d8bce3dffc4f783a718f969ff96.json",
+      "sha256": "b158adf41bbdd9d35501a1f782753d03f009d281fa55deb0d9f14fb232d499e5",
+      "bytes": 2382607
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/49bb3d8731f8d9b0be706ec36ee7d07f.json",
+      "sha256": "2775a784159bf899147d3e1806cc91d6a7d48495b9045a78a72995ae6a83917a",
+      "bytes": 21538089
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/4ce46844dcad3d85ab4d27744c41faf9.json",
+      "sha256": "43b8f18442325c3165ae2ee2e0af8e7b0fdaeaf365d24daee42d6618ab18e787",
+      "bytes": 3853465
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/52d09e92d4d633736fc3b98b5104d913.json",
+      "sha256": "7a5f0d729309bc308420053171d1457c40e32b45615552b9821e797737e4cb92",
+      "bytes": 1991254
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/53654555fbecc6286afc78ee99377a65.json",
+      "sha256": "052fe3868daaa37f30d3ae53868c50989d01afcb593fc17f8816db266a1ed883",
+      "bytes": 2395809
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/562c4e2e9292c4b37a81d3880a262e10.json",
+      "sha256": "05537a9f8781c5834feb7a1de4723b7e704ebd72da9d7a1f144660f5516b4b85",
+      "bytes": 75576849
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/56f4c74c76842d9d2fa60e9737824ba7.json",
+      "sha256": "5fb2dc170ce81c22eea5813fb0f41c4e02c8b11850c011bb8d974b401414d674",
+      "bytes": 6502334
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/56f7f878f0b379d4c237b54dfd14d379.json",
+      "sha256": "9601ae216515de6382f5f2f43c375058f29bc57153bf8c60a9e76abdcd6663d8",
+      "bytes": 52196107
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/5e852f3bc7d3a67fad42dbd47a14ed4a.json",
+      "sha256": "8dc5dfbff70bf5db14e8782143e8202f0ba5000bc103c4150e4a362b301957cf",
+      "bytes": 6133536
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/6456db83e7dbcdad282e952578778c4a.json",
+      "sha256": "5cb6fa3580e8eb5c0aba876d03e35ab1c7406b046550497334a71ec91af71ea8",
+      "bytes": 664338
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/6f7ee3b46b40b952be0324a596cb26dd.json",
+      "sha256": "15f0b1cbb062f880c49c072af19b54654be3b5670f5a7d046e270e90a1b97902",
+      "bytes": 19523843
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/7c69aa0ac4777fa7ace2a4d920abdba7.json",
+      "sha256": "c2cfdd0c3638046b1700ff512346954340e6300e84133119547144ab746840e0",
+      "bytes": 45423453
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/841f55d44627b51c656eb2dc331e54a2.json",
+      "sha256": "ed5c1c2fb1a6b1cfe04f4ddb044335be203aa0fc5492c6b4e221098453cb83f0",
+      "bytes": 23055138
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/997a7052855a4de1ab3308da2d220dd2.json",
+      "sha256": "abfdaaa8de67b42176da4f010616058747c1f1ff6e0ce563ebe98f12d9116f0c",
+      "bytes": 847650
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/a0fbbe2465b57f50e4185d1e901e4111.json",
+      "sha256": "f45c5f7877ca11518d76ff6de7d43c6b423d79da02e0e7bbd613d5c107ba645f",
+      "bytes": 188511
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/b0e7d8971808a5c9621bf13baee0245f.json",
+      "sha256": "1e5505d9ab7db0ab4dcc1eb33d7ed174c49b19a5510cf6382e12aaf6aa0e1453",
+      "bytes": 75480822
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/ba4c5a678d1bdade4be0502e4af029b3.json",
+      "sha256": "5989a87964cb2f008139903170445949bc354c2a1285e6fa44c403617f281a09",
+      "bytes": 86948360
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/c098aa28ec44bbc76158f2fe591ede8f.json",
+      "sha256": "0d48f062aaa18db7ba6f09ecf15e5b7f9c9730b77ab8fadc1036d51050882d44",
+      "bytes": 209414
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/c976ae629f51ee7a267a756aab2a9319.json",
+      "sha256": "8fe1e82bd90f2e7cce5b289df22b1e7753bb23987fafe57c6974b92dea758dbf",
+      "bytes": 96081
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/cdd633382c1892d78c0e33671d045dee.json",
+      "sha256": "2506354fcc8b790bf1d871949cd7291390f849b54d4688dbb1e19cfa5f4a6377",
+      "bytes": 7720862
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/d222104e4ca3fa1887a2fca1feeb1e2d.json",
+      "sha256": "3da7ccc493c1ca8b770b1aa2c4c79a5e731c49000d1951ebf864209849b67637",
+      "bytes": 616640
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/d2f3c5472d59696702c9e017b35e0b29.json",
+      "sha256": "a046ffcba95ea5821769d1cf4b2ae826c70ba50ab1f3b6afe9850e1017112f88",
+      "bytes": 134110
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/de3c10a865584c3fd97e27f9f8085dae.json",
+      "sha256": "bc25a376867f48826c56dc5703c45ddac8d3aad20dfad72f582c91451a3f6d48",
+      "bytes": 23848140
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/e2a9fdf424c82dc845bb377ea10557e3.json",
+      "sha256": "fdcfe8fbd00253ff836d799cc67a3196ca8e7e34248a5515b35cd53f97974125",
+      "bytes": 3198808
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/e599ce1506f41f85750ca0286978058e.json",
+      "sha256": "6599efb7e0ba89d1cd17306443a51ec59d0662b67958bee919e4fea15a082228",
+      "bytes": 99359
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/e60b4344cd0009e6b95769219c6b7efb.json",
+      "sha256": "ab46a6bcd63219f461821840b35098288419247bd7a0575d19e49e977000afc7",
+      "bytes": 503443
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/e76475f1c0fa55af180cebc21c0a02d4.json",
+      "sha256": "b9baabe7f7cdede84c99615609fa845ab6ea781521fb6c2237870d99b75db619",
+      "bytes": 2363029
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/e8f771f5dc9cef8df6c6e5a33b18d933.json",
+      "sha256": "0250fe0a32113786b6cb87debfdc8576a5394cb8c99b396cadfc168f89822f27",
+      "bytes": 1430247
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/f317c1be04375047d0d52330a9f9fb3f.json",
+      "sha256": "34f0a9abea7774f12b182ee5512dd7a85ae63c413896478ca266ea2b065d4143",
+      "bytes": 91843
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/f5fef14bb0037103e9e6621d2d3d4eb3.json",
+      "sha256": "03b7123dbe471b02307fc94f326ee5ce41b1a5c6e0540e275dc6a0c7e88f0814",
+      "bytes": 32659405
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/fcc5384e26ec9a6e1f4a8bd745010e2c.json",
+      "sha256": "dea12cdd92f1d7cda97f900cebba2f1c501e739179289659e5ffa82ed08539a6",
+      "bytes": 1311255
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/fe467a89d609f29eb5990166bd1c513b.json",
+      "sha256": "7aa7a2403034011853b142aa200b0c6e23f42f6bfff7440ee89595dd0a30da12",
+      "bytes": 70253
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/cases/fefb3317702a2623b59bbac95ead45c8.json",
+      "sha256": "93b443b20645e8ed86c5a8005096ff68a156327ef39f771f896e0a7a208649ab",
+      "bytes": 6201302
+    },
+    {
+      "path": "batch_extension/paper_counts_scopefix_v032/plan.json",
+      "sha256": "03f546e0ab48e11c8b685f8ecd96e352d0cffaae67b9c15b17e206a203a1b213",
+      "bytes": 29551
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/0caf7db128eca4fa30934227d1573158.json",
+      "sha256": "3e3487ebe6150631095d94c1ca31d5ed24ea39f0c0128db788efcf8ebcc8c1a4",
+      "bytes": 3120994
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/0f36b4c752746e3e73bb39de23209c0c.json",
+      "sha256": "5ebf9e9eb452c8ac1d80eb035319d35e0fb28c8e96d3232f75da933fd05ee35b",
+      "bytes": 38517647
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/0f8c3a8d966d04e5fa74c3849d4f51aa.json",
+      "sha256": "a05d8da693f569804c66b4b7d5a6e8d5238b15d01218cbfc5acf69823aa14d2d",
+      "bytes": 2395813
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/27e640f28492dd6b9112ceb941c36672.json",
+      "sha256": "d6e8e16b5f3b817ee15bd20756ec8ee6f7df0ed6a2e8e00561358f0d581ce147",
+      "bytes": 31657762
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/4bfbd53232adf1040439ffdb7a890037.json",
+      "sha256": "de6a5c200e9c534b632132ee69e121cd54019ef7888e8ed77c561c6d0351eaac",
+      "bytes": 5318977
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/65ee993a625824d775137bc8451e56f0.json",
+      "sha256": "9f9a723f97ec15ff8fb95c875576165e091cdc7b73ec90d273c826d61312c512",
+      "bytes": 3183682
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/6898be05aa8c27cfb79e0cdcb2fe48ab.json",
+      "sha256": "46e8544b5a1e07d23dcfb5ed128d2672362066419b373e9f2d73f088141ae1c4",
+      "bytes": 25686113
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/6972febecf6dcee414e27725f2073212.json",
+      "sha256": "e5f91d91a498e58cd115128a8b785d2f6b5c5af36d75f7f3a5bdb5a98419f17f",
+      "bytes": 49711792
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/6e2ce08959af3d57c5683a87ebd14163.json",
+      "sha256": "3881b96a67259f62695e5309344eee214aa11f0681b1ddbe1ae5b75e569111d8",
+      "bytes": 2250954
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/7f6615841253f99af8aa873134e4f9a3.json",
+      "sha256": "bd8daa02936cd724e7f5c3c82738e42ad820546f91a98fb4024013e6bf4a44dd",
+      "bytes": 57899044
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/8278edc29aee17c6f4712099efaa4bc8.json",
+      "sha256": "0a73476b41d1b9296765fa00643ea62fe4fb8fa1f21dc8f71de0eec6aecdcded",
+      "bytes": 37564466
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/889471f8edbea88ce1a8364f2dea3d7d.json",
+      "sha256": "7f06c117d49c0d1b10990bf52c8ed8f49bec8db8fe44eff03beef7f83e61fb8b",
+      "bytes": 81866140
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/97dbbdc8e43d291757565f917d6cf243.json",
+      "sha256": "2352003e37d3b8cda15cbcf2657a87030e60a8d107012cfb2cf89238f44bcb14",
+      "bytes": 71284291
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/9e9cb468169840bf8b4fd213c35df6cc.json",
+      "sha256": "f2878597df2ebaf9ccbd1380bf3b8eaaf7339b96c0862167cc2a979a45d337fc",
+      "bytes": 5160782
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/b6313dcfa5fd73cd8db2471917a259e5.json",
+      "sha256": "9c966216976a448ab8c64d243caa1c9da5cfbfe1b14e74a30bfdc0fd866490a6",
+      "bytes": 3196450
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/c81cb3c3dcd75044e650e2943d2bd6f2.json",
+      "sha256": "0dd922cf75a9c5d255fbe2e1907d0f0aa276c5d7cbbe17a01e67bf9c4af62661",
+      "bytes": 5212714
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/ee04719f6b72aca8bcd972c22dea83e3.json",
+      "sha256": "536725bdf029c806a904af5b62232910efd9c337391b9dd57383a84995e0b95d",
+      "bytes": 49674730
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/cases/f63f9d4fe2c6d6eb2960e678586e55e1.json",
+      "sha256": "dbea40244718931b679840bd9ce08050cc0b29dfb7ecea09e598684744099008",
+      "bytes": 2332889
+    },
+    {
+      "path": "batch_extension/paper_fractions_scopefix_v032/plan.json",
+      "sha256": "0e1cf683fbf7ff8c06ab66251bb90c180e33ebc213ea5aa0c2dc245767cbb35f",
+      "bytes": 19934
+    },
+    {
+      "path": "code.lock.json",
+      "sha256": "e9a8a9d0d0e2c793907d53bfa6f385daaafe169a4ff62d5d378a76b0b295beb5",
+      "bytes": 2068
+    },
+    {
+      "path": "config.lock.json",
+      "sha256": "29228309598f1c5dfd2648efe4232296628622a6e3e8770be1cfd41118641858",
+      "bytes": 3073
+    },
+    {
+      "path": "data/movielens/manifest.json",
+      "sha256": "7597b85ba294cc589d31975f345f7f0cc407f6aa99da6d198b7609c561d8fb8c",
+      "bytes": 816
+    },
+    {
+      "path": "data/yelp/manifest.json",
+      "sha256": "840c044d5a1ffd93f64ba82fcb940181cd70ac047c459ea1a45960c7fe5fcb4c",
+      "bytes": 861
+    },
+    {
+      "path": "generation/movielens/requests.jsonl",
+      "sha256": "e6ecb638ab23423a6fa28d77d59466194107819789df6a584d4ef598dd971d79",
+      "bytes": 2844569
+    },
+    {
+      "path": "generation/yelp/requests.jsonl",
+      "sha256": "0c4723892663013f21dcfecc1f0bcec619bdd4c2af36ee60ef660da83208b9e2",
+      "bytes": 3012068
+    },
+    {
+      "path": "private/annotation_key.jsonl",
+      "sha256": "2c35f4615f7656dfa8c893c125ede5d2d3e828274b05a05e7177a193e13397ce",
+      "bytes": 49650
+    },
+    {
+      "path": "private/movielens/scenarios.jsonl",
+      "sha256": "6341fff1dd971152e22c96458a5347f810925b53150bcaaf933513e21efb0e93",
+      "bytes": 1711439
+    },
+    {
+      "path": "private/yelp/scenarios.jsonl",
+      "sha256": "65fdcfc8845cd54f94fe84499565fde57bdadc6dc8dba5fa51b61cab8fa33a80",
+      "bytes": 651807
+    },
+    {
+      "path": "recovery/gold.before_recheck.jsonl",
+      "sha256": "c5891a0529dc9e719030e726e4a1be5c5145632e3cfff714d34bf41eabf7579a",
+      "bytes": 269835
+    },
+    {
+      "path": "recovery/reference_recheck/changes.csv",
+      "sha256": "424ad7d77ee47eb27e08b4368ac5e6ca0ef11484cbdbb0f1d808fd3da343c106",
+      "bytes": 4359
+    },
+    {
+      "path": "recovery/reference_recheck/finalized.json",
+      "sha256": "8d8223e874c0987a4666d16f0349feeb576b39d7cca2f201747cea5565146977",
+      "bytes": 375
+    },
+    {
+      "path": "recovery/reference_recheck/labels.jsonl",
+      "sha256": "57fff86dbdba681e1f1c8b8494b25056b0c73835cb67f81d5c499b98fb25c19c",
+      "bytes": 35658
+    },
+    {
+      "path": "recovery/reference_recheck/screening.json",
+      "sha256": "a322362c0eb93e326508ee206cee85117746754dbbc4cb2741cf208bd6ce921a",
+      "bytes": 249
+    },
+    {
+      "path": "recovery/reference_recheck/tasks.jsonl",
+      "sha256": "9b49298b8b87a2d138c6d3d7c5f3fb255244437f52a468e19a8b4e0ec7025057",
+      "bytes": 52460
+    },
+    {
+      "path": "resources.lock.json",
+      "sha256": "d980902884de5c77f459f5584b7cea15fb75cabdbe93f978e88b587704cf5c63",
+      "bytes": 786
+    },
+    {
+      "path": "tuning/selected.json",
+      "sha256": "c7f0ed16f4054a531fc293e232099be33a1fef35cba68d5245ac32c6bfbe1e09",
+      "bytes": 1203
+    },
+    {
+      "path": "unlearning/analysis_inputs.lock.json",
+      "sha256": "6989fc5493fc2a8aaf6518e0be240dab9f2b4d2d54c831d8f4cc057c324f3e2f",
+      "bytes": 176
+    },
+    {
+      "path": "unlearning/movielens/case_selection.json",
+      "sha256": "6a7ee6169f068b706e731c07b2dc03392168e776e68b460f563bfa7343ae1791",
+      "bytes": 47557
+    },
+    {
+      "path": "unlearning/yelp/case_selection.json",
+      "sha256": "640b4e27547154c86a324f03b8626bc08e34267444f6c1c63e978707294ef7ff",
+      "bytes": 31674
+    }
+  ],
+  "namespace_migration": {
+    "schema": "request2forget.namespace_migration.v1",
+    "release_name": "Request2Forget",
+    "origin_archive_sha256": "38c74b62f6d17a43ee7ea581553cf92bd5154f3d6dafd62e9241caaaa70af0da",
+    "origin_manifest_sha256": "b67422d8949141f2ee39a506ff3fae0b69ed916b3251f3f24d8b04279d9b96d0",
+    "version_policy": "The recorded benchmark version and all scientific record identities remain unchanged.",
+    "historical_identity_policy": "Recorded source, reference-history, registry, plan and case hashes retain their original values. The files array and inventory identify the released representation.",
+    "changed_payloads": [
+      {
+        "path": "scopefix_v032/evaluation/batches/fractions.json",
+        "original_export_sha256": "56c62598b20c4e57eff7710bb6c5be1a01f7ca8a275550cc3517bb9151c9e709",
+        "release_sha256": "984c45aadacc14374ba5a4ed70a38e8946cc46663718e0055c4ca541768805be",
+        "original_bytes": 14583668,
+        "release_bytes": 14583672,
+        "replacement_count": 1,
+        "change": "Top-level schema namespace changes to request2forget; all other JSON values and formatting remain identical."
+      },
+      {
+        "path": "scopefix_v032/evaluation/batches/counts.json",
+        "original_export_sha256": "ed2bf0641a326d03c1e130c0faaae004ae6159dab2b5e08ab5c7f9f6871dd549",
+        "release_sha256": "c84b9399bb790477fd0695d1cd27c985d3353169b03cf4524b8c7fa146a529af",
+        "original_bytes": 18832311,
+        "release_bytes": 18832315,
+        "replacement_count": 1,
+        "change": "Top-level schema namespace changes to request2forget; all other JSON values and formatting remain identical."
+      }
+    ],
+    "unchanged_payload_count": 31,
+    "manifest_inventory_policy": "Manifest and inventory are regenerated for this namespace migration and are excluded from the payload files array."
+  }
+}

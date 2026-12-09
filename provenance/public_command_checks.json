@@ -1,0 +1,61 @@
+{
+  "checked_utc": "2026-11-18T13:26:32.993034+00:00",
+  "software_version": "0.4.0",
+  "validation_runtime_python": "3.12.14",
+  "scientific_modules_verified": 24,
+  "historical_to_release_mapping_verified": true,
+  "native_batch_driver_verified": true,
+  "retained_index_equivalence_checks": 585,
+  "tests": [
+    {
+      "command": "python -m unittest discover -s tests -p test_public_workflow.py -v",
+      "passed": 13,
+      "failed": 0
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_benchmark_import.py -v",
+      "passed": 5,
+      "failed": 0
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_namespace_migration.py -v",
+      "passed": 8,
+      "failed": 0
+    }
+  ],
+  "total_cpu_tests_passed": 26,
+  "package_compilation": "passed",
+  "isolated_wheel_installation": "request2forget-0.4.0 installed with --no-deps --no-build-isolation; console entry point works outside source tree",
+  "command_help_checked": [
+    "python -m request2forget --help",
+    "python scripts/configure_run.py --help",
+    "python scripts/run_batches.py --help",
+    "python scripts/use_paper_settings.py --help",
+    "python scripts/import_benchmark.py --help"
+  ],
+  "cpu_result_pipeline_fixture": "Native batch report, collection, and numerical analysis pass on explicitly labelled software fixtures.",
+  "source_rejection_checks": "Unknown experiment maps, altered current locks, edited migration records, modified sources, and ambiguous archived source candidates reject.",
+  "benchmark_payload_check": "All 33 payload sizes and hashes, 10000 request/scenario joins, 300 human-reference joins, 59 individual targets, and reference-history fingerprints verify.",
+  "benchmark_full_registry_import": "Requires provider source datasets and reconstructed registry; fixture import and full frozen-payload checks are performed separately.",
+  "gpu_experiments": "not rerun during release validation",
+  "windows_gpu_environment": "not installed or executed in this validation runtime",
+  "graph_dependent_core_tests": "not run; torch and pytest are absent from this validation runtime",
+  "source_verification": {
+    "scientific_modules": 24,
+    "missing": [],
+    "extra": [],
+    "changed": [],
+    "scientific_source_verified": true,
+    "batch_driver_verified": true,
+    "namespace_migration_verified": true,
+    "retained_index_equivalence_checks": 585,
+    "batch_execution_support_verified": true,
+    "gpu_execution_tested": false
+  },
+  "benchmark_inspection": {
+    "command": "python scripts/inspect_benchmark.py --benchmark benchmark",
+    "status": "verified",
+    "verified_payload_files": 33,
+    "tampered_manifest_rejected": true
+  }
+}

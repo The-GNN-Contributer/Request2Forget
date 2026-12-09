@@ -1,0 +1,10 @@
+{
+  "unique_requests": 300,
+  "judgments_required": 600,
+  "status": "complete",
+  "resolved": 280,
+  "ambiguous_or_unsupported": 20,
+  "post_annotation_recheck": 62,
+  "reference_version": "scopefix_v032",
+  "original_agreement_preserved": true
+}

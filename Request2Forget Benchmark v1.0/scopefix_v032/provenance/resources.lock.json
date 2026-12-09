@@ -1,0 +1,26 @@
+{
+  "sources.lock.json": "6bf0073e7eb75a21ccafa2a79860a012f4180f364c64e9494cb23c9c228503c5",
+  "models.lock.json": "045093ca262bf0db21d84ee1ad5d537035b3d5e5eeda95d946d93b289f64d8cd",
+  "runtime": {
+    "python": "3.11.7",
+    "os": "Windows",
+    "os_release": "10",
+    "machine": "AMD64",
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "torch-geometric": "2.6.1",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "transformers": "4.51.3",
+      "accelerate": "1.6.0",
+      "sentence-transformers": "4.1.0",
+      "rank-bm25": "0.2.2",
+      "bitsandbytes": "0.46.1",
+      "huggingface-hub": "0.36.2",
+      "filelock": "3.18.0"
+    },
+    "torch_cuda": "12.8",
+    "active_gpu": "NVIDIA GeForce RTX 4080"
+  }
+}

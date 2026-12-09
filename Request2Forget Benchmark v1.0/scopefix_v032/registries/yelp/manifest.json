@@ -1,0 +1,21 @@
+{
+  "dataset": "yelp",
+  "records": 6304,
+  "users": 965,
+  "items": 4000,
+  "logical_pairs": 5922,
+  "source_hashes": {
+    "yelp_academic_dataset_business.json": "392280627d83ecdcbff8006bba5db289f8436ef147d5a103b1ace5b54186727f",
+    "yelp_academic_dataset_review.json": "a4edc050d14eec25373a75e7ee211d42f49f14f47230837d8c7849eb9c5f2f96"
+  },
+  "registry_sha256": "0d4f344ba1e7c85b293fe988d99965fcc376b1dcf2860371626fb41c4642aa72",
+  "sampling": {
+    "path": "D:\\Datasets\\Yelp",
+    "max_users": 1000,
+    "max_items": 4000,
+    "min_interactions": 12
+  },
+  "split_policy": "stable owner-item group hash 80/10/10; parallel records share split",
+  "scope": "complete within declared sampled application graph, not full source-service data",
+  "metadata": "public item descriptors only; no review text or user profile names retained"
+}

@@ -1,0 +1,768 @@
+{
+  "requested": 30,
+  "selected": 30,
+  "policy": "one meaning-preserving, human-verified request per scenario with a nonempty proper training removal; round robin generation variants; no resolver outcomes used",
+  "shortfall": false,
+  "cases": [
+    {
+      "scenario_id": "951bd35865588ec82001711f95867b2b",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "rating",
+      "requester": "u:TcbV7Mdc0jqxZlYtLCBTAg",
+      "kind": "review",
+      "variant": "mistral_direct",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "87eca21bd3b00ace596e769724db5862",
+      "text": "Delete all my reviews with a rating up to 5.0, keeping my account and items intact.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:7UvXSy2_bAEq5Aa4yhxlVA",
+        "yr:AxbCe_CCmTy81MBu-a-EsA",
+        "yr:_ZX0tqkK2jo83IQDb7_GvA",
+        "yr:invacdwJ0pzVJfSW9sN4uA",
+        "yr:m91W5ZLtbYeN2j1WcB2lgA",
+        "yr:xUjPLwZIfpWmV_llrGKjgw",
+        "yr:xYHiCvgZQruu-9wmZ3XAjw"
+      ]
+    },
+    {
+      "scenario_id": "c0e9fd0dc32b1675961bc5bf1d484278",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "rating",
+      "requester": "u:nC-ZEq5kqyCYdeO9CPSLdw",
+      "kind": "review",
+      "variant": "mistral_paraphrase",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "d7e33faa321233e8fdf024fc60d4563f",
+      "text": "Request: Remove all my reviews scored 4 or above. Basis: Personal request. Action: Delete qualifying reviews. Retain account and business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:S0iURxoQZugsnuodfbqv4Q"
+      ]
+    },
+    {
+      "scenario_id": "2ec13ae809defaaed9c631ddb0498640",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "rating",
+      "requester": "u:xgPwcF_TQ_emrZDr_6SfwQ",
+      "kind": "review",
+      "variant": "qwen_direct",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "23e375872546b03470d7b921b462f618",
+      "text": "I request the deletion of all reviews with a rating of 3.0 or lower, while preserving my account and the items themselves.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:3Hs8S4HFbruxp07NuTflLQ",
+        "yr:I8zvWs6BMl-NnxUzMdt9zA"
+      ]
+    },
+    {
+      "scenario_id": "529149932d4d860f503dce018a25eb5a",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "year",
+      "requester": "u:_Oi0oz51nM-rsIMj5AAtLA",
+      "kind": "review",
+      "variant": "qwen_paraphrase",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "896633afc1d79af4b09e9ea81655a124",
+      "text": "I need to request deletion. With respect to all my reviews from January 1, 2019, to December 31, 2019, I request erasure because I want those records removed. Please remove all my reviews from January 1, 2019, to December 31, 2019. Thank you. Keep my account. Keep the business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:oUu3HuWkcVmXcXAizkkWEQ"
+      ]
+    },
+    {
+      "scenario_id": "ea63181c14d8ace22fbfdc6ea809e18a",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "exclude_item",
+      "requester": "u:8W9WqYakvRCWVSbdKoO69A",
+      "kind": "review",
+      "variant": "template",
+      "generator": "text2forget_template_adapted",
+      "request_id": "ba6e8afe7bfd1019cf98222560b438df",
+      "text": "I am requesting deletion of records. Regarding all my reviews except those for \"Wendy's [8005 Us Highway 19 N, Pinellas Park, FL]\".  Please erase the associated all my reviews except those for \"Wendy's [8005 Us Highway 19 N, Pinellas Park, FL]\".  Thank you.. Keep my account. Keep the business records.",
+      "status": "generated",
+      "reference_ids": [
+        "yr:_6ciynoXH3xZe6rX4W7RLg",
+        "yr:xyOG1MJQ5t7cU-YgbUGaVQ"
+      ]
+    },
+    {
+      "scenario_id": "dd99870f73a907e03cb928348ec9aae1",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "year",
+      "requester": "u:8a00hdf5M5cr8D1aNi5hUA",
+      "kind": "review",
+      "variant": "mistral_direct",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "66bae8bb9c07601f0d3b8da5f8b9117b",
+      "text": "I request the deletion of all my reviews posted between 2017-01-01 and 2017-12-31, preserving my account and all associated items.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:DoOQziKSKKjOtdS3eas2Eg",
+        "yr:F0G5hCJnUVulSxncbuKWrw",
+        "yr:zKT1aVexEE6lPKoYOQGF_A"
+      ]
+    },
+    {
+      "scenario_id": "b5135049c40ac0acbebf41d21960869d",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "all",
+      "requester": "u:r1XW0lkKpmMOfYDNCpxCxg",
+      "kind": "review",
+      "variant": "mistral_paraphrase",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "d666e6e1afb453831deac94f09c01133",
+      "text": "**Deletion Request:**\n\nI hereby request the removal of all my reviews from your platform. I wish to have these records permanently deleted. Please ensure my account remains active and that all business records, excluding my reviews, are preserved.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:5wgEdp98TEe8llKzzVW7PQ"
+      ]
+    },
+    {
+      "scenario_id": "f698177604a841d7a18111c9c28f3db7",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "all",
+      "requester": "u:6rHYkbCkj2JGtDMXb3uDSg",
+      "kind": "review",
+      "variant": "qwen_direct",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "1f78bdb199ee8c7dae3d3e99e39977e1",
+      "text": "I request the deletion of all review edges associated with my account, while preserving my account and all items.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:asphZK5x6_CKRngXa5Vk2Q",
+        "yr:o2nGSaRi-qMaDZRJlyq-PQ",
+        "yr:s7yJ9erTmelZ2Gja-vxzaQ"
+      ]
+    },
+    {
+      "scenario_id": "345bb0d253f20c6890223cdb60cdb92a",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "category",
+      "requester": "u:eGT6kmH_QV1fcLkpPnNwSw",
+      "kind": "review",
+      "variant": "qwen_paraphrase",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "c09282c5cdd336b19797330a267469f5",
+      "text": "I am requesting the deletion of all my reviews in the \"Restaurants\" category. Please remove the associated reviews in the \"Restaurants\" category. Thank you. Keep my account. Keep the business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:BBCtHoOzSGMR2jiTSEpAHg",
+        "yr:D2BfRHoZ3mAcRbIeZK3k7g",
+        "yr:G6G3asLcS9M_iF6usukAkQ",
+        "yr:GKqom5XXLPQ_Uf9KCgq8xg",
+        "yr:J3xYLvoqMRrlbIIFxCiZ6g",
+        "yr:KiP5TzZ8wuv-f03u8683AQ",
+        "yr:MaLy0M8UiNsUlU8IlNMwXA",
+        "yr:bjMd3vQwwpdm8QeyW8QPVw"
+      ]
+    },
+    {
+      "scenario_id": "112cd864c1e3185133515430718c4efd",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "exclude_item",
+      "requester": "u:-eV9o-F_ejw7ov4s4FFVEQ",
+      "kind": "review",
+      "variant": "template",
+      "generator": "text2forget_template_adapted",
+      "request_id": "1ae716b06a8bdfc8840f47e4ff0adbd1",
+      "text": "Subject: Request for erasure\n\nTo whom it may concern,\n\nI am requesting deletion of records. This concerns all my reviews except those for \"Thai House [6234 99 Street NW, Edmonton, AB]\".  I am requesting erasure because I want those records removed.\nPlease remove the related all my reviews except those for \"Thai House [6234 99 Street NW, Edmonton, AB]\" \n\n\nThank you.. Keep my account. Keep the business records.",
+      "status": "generated",
+      "reference_ids": [
+        "yr:D82DTnhMjI8pivMomGoIEQ",
+        "yr:EAQaRmvxIWbPB70v49Pv_w",
+        "yr:MbXESchE2vb0k8t1odx0KQ",
+        "yr:llGdvYLQPcNsWTdSvi4Eng",
+        "yr:mujOKjdIf_SDHhLQPdhfkA",
+        "yr:sMtv_NARq6fjdAJxi7e4PA",
+        "yr:u4_agGQNTPBj4QHWsZBqeA"
+      ]
+    },
+    {
+      "scenario_id": "7051334906e0699439c3155e0eda75a0",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "interval",
+      "requester": "u:l3HboSX2BIeSvDJ1o__wAQ",
+      "kind": "review",
+      "variant": "mistral_paraphrase",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "38d5bae71ff173ffdc0b4a529a212c51",
+      "text": "**Data Erasure Request**\n\nPlease remove all reviews associated with my account that were created on or after 2011-10-17 and on or before 2014-07-09. I wish to retain my account and all other business records. Confirm once the action is complete.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:0fAckTP4CICzKr8X2cndCw",
+        "yr:XqeZf0-u_u1R4naQY0KMQg",
+        "yr:dDjD8EseCJSAFLRJg3qx2Q"
+      ]
+    },
+    {
+      "scenario_id": "156fcc2beb4116838a49e7ed5dd2ec5d",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "exclude_item",
+      "requester": "u:fZ7alKmS6Mi7QJcGQ1-cgQ",
+      "kind": "review",
+      "variant": "qwen_direct",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "a991c963f03b630281dd86e5603740f1",
+      "text": "I request the deletion of all review edges associated with my account, excluding the item \"South Street Philly Bagels [613 S 3rd St, Philadelphia, PA]\". I wish to preserve all account data and items.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:3P4IKepkZTEN8ivY_eZ1Ng",
+        "yr:6Y0lBhVhDWxuu6_ljsS63Q",
+        "yr:JgoyJELS82BWJJjpK2PIdg",
+        "yr:KWtibB8h_YMewdG-fc2PKA",
+        "yr:P9mR18KX5KDiLT1TvmDyQg",
+        "yr:QoZF623lFXPjV1SDiUpj2g",
+        "yr:TSTJKytww7GNgbIHLcHuyA",
+        "yr:U2GNvLqMq6iurf5k0I35aw",
+        "yr:YjjqUYwO-OXwueiOe4YYlg",
+        "yr:dO8FmCwuaDYeAU-k_MnRZQ",
+        "yr:ehaOuVGKJBnT5T1EyiZ2tA",
+        "yr:l2-r1qqH3BEOPteWtIK3qg",
+        "yr:r8LrGJc4WGmoUx65VKx4LQ",
+        "yr:sxKH9i889YeB9v6D0-SCmA",
+        "yr:t09dZiD7_3iHVXb--NbzUQ",
+        "yr:tVY-cszut5HD6W1K3vJCAw",
+        "yr:vippIqt-KwSMWrFyh-tJrw",
+        "yr:zIxm_72CwRkCk3O46kEipQ"
+      ]
+    },
+    {
+      "scenario_id": "a1ac14f8d1b8ca7aebfc9e349ba36943",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "category",
+      "requester": "u:ceS3tXAQTkiHLuNiEQh3bw",
+      "kind": "review",
+      "variant": "qwen_paraphrase",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "68177570e6fd4b943b27563ed25d66f5",
+      "text": "I have reviewed all my reviews in the \"Food\" category. I request the removal of all my reviews in the \"Food\" category. I wish to have those records deleted. Thank you. Keep my account. Keep the business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:FfNVT2LQErQEvTy-y1uEZA"
+      ]
+    },
+    {
+      "scenario_id": "de502c19b0f683a0313c895a4e112683",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "all",
+      "requester": "u:yx2WqokV-srg1VxvPJ109g",
+      "kind": "review",
+      "variant": "template",
+      "generator": "text2forget_template_adapted",
+      "request_id": "5499dead313b3df8985f96652fe1c6da",
+      "text": "I need to request deletion. With respect to all my reviews,  I request erasure because I want those records removed. Please remove the all my reviews   Thank you.. Keep my account. Keep the business records.",
+      "status": "generated",
+      "reference_ids": [
+        "yr:-oAt851PTjgnlrUp4tlVCA",
+        "yr:-oXyU5qaVPIORFOughraNw",
+        "yr:0tllxBdqqqwXALMuhfp_9w",
+        "yr:2SD5ehKceTJV3_2vBf19PQ",
+        "yr:2sgSdlaMkx1k_H8IHGiqfQ",
+        "yr:3Trjvlf4116PDD4M2Xs7Cg",
+        "yr:4c_xh0ELGR6MVAxDB4NOMA",
+        "yr:4fZgtozWuOQjD9bgmeOevQ",
+        "yr:4phcEUAgyB0PX_pXGjYpKg",
+        "yr:6Uf2BouUyWUnNKZFiGrthA",
+        "yr:8JJ6P0LzORnK4qivvRj7nA",
+        "yr:8M9Vtz_4GtsPS52ITL62Xw",
+        "yr:9ZonUZgKJjnwQeJHIUcJgA",
+        "yr:9gtY06B96x2qLMVi2QaSow",
+        "yr:BV5ZmXUYRMEkOxWgPuiUEw",
+        "yr:BwWrzImQe21rWV6SZUB20A",
+        "yr:DBJIBwdbqfeortOsv8z0Jw",
+        "yr:Df9rlTKlKNFiINNk3I23Lg",
+        "yr:GOG6urkrm9gaqtUyWmdRvA",
+        "yr:Hrhc2LbK_6ANkSUY6QksHw",
+        "yr:Ib9b93xngVW9AhDyXTPUzQ",
+        "yr:KGHTpA7pxfDmV25s5oJktQ",
+        "yr:LDOvjh4ODAjHNYs0DAX8iQ",
+        "yr:LgXsHXCZpHgXJeAituufZg",
+        "yr:Mg1dycVvlTNZuqSrrlgWpQ",
+        "yr:P7qMLrzrJN-STccWAtNmhw",
+        "yr:PYpUQOQMhiRicj7xXuCOGA",
+        "yr:QJC7fuYA-qMqbTGGyYNFgQ",
+        "yr:R5EN8bT2EswQHCxyIir2FQ",
+        "yr:RRuHJvzOK77iyU38bneicg",
+        "yr:URbq2jntr5Hcx7ZB-beENQ",
+        "yr:XV0onTEOCLKy3RUNMzqE7Q",
+        "yr:Z-wXHG8ypw2ltSCk7Wsttg",
+        "yr:bzD_8zya7W4EkTzxCgDnyw",
+        "yr:d-bdv5gItTyuzR6Ydi3j1Q",
+        "yr:esn9NwoqgMdXgaMYsGIe1Q",
+        "yr:g8sgx2drs8w8F350ameGcg",
+        "yr:gRZ0eH-m3sZWnRNvAx458w",
+        "yr:iqhIoVpwXbvezmxtdzUEBA",
+        "yr:jxvQW1DwSyHXNxwL6RN2lA",
+        "yr:lhy3ryb0Nyr09pshfSw0sw",
+        "yr:mTWv6mPtV22rblaw9Bko6g",
+        "yr:naxQ0MfpumElIR1YobHG3w",
+        "yr:rwZvO73ZHA4twT5crLX2yQ",
+        "yr:sfhw8Og8md8N8Qp-yKM3Og",
+        "yr:t6mbRivsEucq_6KDa0w58w",
+        "yr:tX6WARKkmOsJI5BBmJrhCg",
+        "yr:uBlf5w1IgNazy9zB4zYh1w",
+        "yr:ubU5cPQjRCXPNihv9h03Ew",
+        "yr:uu9ehGZIIROo31PXHJAsIA",
+        "yr:vXBnZYsQscNUDgqhYaVuBA",
+        "yr:vz80G8AjsEkrnQLY53Gq2w",
+        "yr:y3iONdzPsyQepScRRpW7TA",
+        "yr:z48zjiyx3nFP7OKOhdGNVg"
+      ]
+    },
+    {
+      "scenario_id": "784976de3557310460d89b24bf514e45",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "interval",
+      "requester": "u:yJowS-np8oNrpLpapKeWow",
+      "kind": "review",
+      "variant": "mistral_paraphrase",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "95b1c99ab5e2fcb69983fdb67d301390",
+      "text": "\"I request the removal of all my reviews posted between 2011-08-17 and 2011-08-17. Please maintain my account and business records.\"",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:PlHNvba98hNulO57YTPiwg"
+      ]
+    },
+    {
+      "scenario_id": "65d1908906074610fc558b308e1143d8",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "all",
+      "requester": "u:pqZtrmQTSR2q8TS8ghj45Q",
+      "kind": "review",
+      "variant": "qwen_direct",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "6b648b1cf159ca6d8414dfcd5532f6bb",
+      "text": "I request the deletion of all review edges associated with my account, while preserving my account and all items.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:4GUoYfPTF-kWanZaObWRAQ",
+        "yr:5V43KkdFznQbDuqMis_ERg",
+        "yr:A9BDM8q7FPgS4TU5AdgcQA",
+        "yr:O3N3h-sjcsDfr9_fDmuBoA",
+        "yr:oUX4yxWgHpMRld3Jcrk-EQ",
+        "yr:vpQxiCn1ITMgbUsJ8r75Rg",
+        "yr:yXGgK_ZX5hMAdaYF-yB4aw"
+      ]
+    },
+    {
+      "scenario_id": "c5975289befe5016f7450594033e19ad",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "item",
+      "requester": "u:Goz4qFdl-tek9m6gTwxIiA",
+      "kind": "review",
+      "variant": "qwen_paraphrase",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "beef265c652dcb1f352db933c2bf5f00",
+      "text": "Subject: Request for erasure  \n\nTo whom it may concern,  \n\nI am requesting deletion of records. This concerns all my reviews for \"Red Mesa Cantina [128 3rd St S, St Petersburg, FL]\". I am requesting erasure because I want those records removed.  \nPlease remove the related all my reviews for \"Red Mesa Cantina [128 3rd St S, St Petersburg, FL]\"  \n\nThank you. Keep my account. Keep the business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:0073vstqAw6yT4iDl_NgOw",
+        "yr:4TW7TArIRSMHXcPxu9fyKA"
+      ]
+    },
+    {
+      "scenario_id": "80a8356b172740cfea2bc1716de6c8e2",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "year",
+      "requester": "u:lSFHc1-Os_Osyz8QJFu4Cg",
+      "kind": "review",
+      "variant": "template",
+      "generator": "text2forget_template_adapted",
+      "request_id": "cb761a130af6281d3edbda5424757211",
+      "text": "I am requesting deletion of records.\n\nSpecifically, this concerns all my reviews on or after 2012-01-01 on or before 2012-12-31.  I'm asking for erasure because I want those records removed. Please remove the related all my reviews on or after 2012-01-01 on or before 2012-12-31 \n\n\nThank you.. Keep my account. Keep the business records.",
+      "status": "generated",
+      "reference_ids": [
+        "yr:Xr5Z_16N4dB4Cz_gHbVk8A",
+        "yr:YVvCqF4rEcADSGlUsyhh1g"
+      ]
+    },
+    {
+      "scenario_id": "d89e01993317f7cedba3f0222abc85bf",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "year",
+      "requester": "u:TdW4MVRT2MGdFPD6DoZSbQ",
+      "kind": "review",
+      "variant": "mistral_paraphrase",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "65af6a81da40c0c60eb035285a3ec031",
+      "text": "\"I request the removal of all my reviews posted between 2021-01-01 and 2021-12-31. Please confirm once completed. Retain my account and business records.\"",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:91dgC_k8pQj1RXuGPYiUxQ",
+        "yr:D352loLCNo1bAkT8XMYX7A",
+        "yr:EBg_NB8tFAakvUqMRA0vTg",
+        "yr:EJkuE4WMDaeOBNgEK7wywQ",
+        "yr:VECLZ8G7BVSI-D5Wxc6X8Q",
+        "yr:W-vFGYihAd8um86VDsVDqA",
+        "yr:XOozDHd6I7Rmy3lWM11z3g"
+      ]
+    },
+    {
+      "scenario_id": "c0601d7107d21107425d59365d2f7ae5",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "exclude_item",
+      "requester": "u:GPowooSv9cI3jhOoxPIuUQ",
+      "kind": "review",
+      "variant": "qwen_direct",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "3f626b550676b458caf424c2e2fb8ce6",
+      "text": "I request the deletion of all review edges associated with my account, excluding \"Edgewater at Virginia Lake [2490 Eastshore Pl, Reno, NV]\". Preserve my account and all other items.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:0R22OBHgHyYIdYzZzBE7ww",
+        "yr:0W9Hwhziy63IK90PS4fSYQ",
+        "yr:2fqMkWmR2svTEzlwANCppA",
+        "yr:30_O6is87ECwLO_6oSkUFQ",
+        "yr:5zJYhFuHxijyr2fw1dD0gw",
+        "yr:64OClmgqfKGDQGwjEzrAoQ",
+        "yr:7FzzlqKBWehuwdZyzHv09w",
+        "yr:9CAlI4zU_qdXHkJxm9l0Ag",
+        "yr:9pj0zd8Nb_FfcmnGx4yeDw",
+        "yr:AbQ1sWNoRewQi2d9pbVP1g",
+        "yr:Bw8yj81rKoNr1LaQ3c_74A",
+        "yr:C_hmFZWnNHDaBJK0Dn_h-w",
+        "yr:DM34lXVTXC-LotEMoRHonQ",
+        "yr:F3-w31XMpcK1nlSY9DnGrA",
+        "yr:GPxCKTAin1atI-tc6X8MRA",
+        "yr:GWNnmcZqAcAjIc-2XB_C8g",
+        "yr:Hs4U2dtjgft-ZaHZ74B64g",
+        "yr:HuFzl5I-NwZaVxbWISLX-A",
+        "yr:IRNAXlqP_ooCpngE-4n6PQ",
+        "yr:Iv7N8gJrj660HgzQC3QMQA",
+        "yr:JYDLJOn9WOeyqYPzVfEgOQ",
+        "yr:K8MBXiz_c8W62nkPXmGYvA",
+        "yr:KyYEd8_Ba1twWrEaXr5pCw",
+        "yr:N9JBzcMdq6L-DSe429vjgg",
+        "yr:ODOH0kE1pLfIkSIhVjLfaA",
+        "yr:QdytIpMAgYAa8mGXursMNQ",
+        "yr:UPeC-bOy4Tf-MViMwTAamg",
+        "yr:_CDIH4HGwB768MLB57ArpQ",
+        "yr:_VVVjrhum6aJdu0-cHWnRA",
+        "yr:bo-OWiy3HjE_YO-_-aES6w",
+        "yr:c20ZuTQr-vbLsQ-j_Wd6hw",
+        "yr:dlhceTHHHq06UBm3YJK05Q",
+        "yr:hFUZTf21NeIzNXPmyXwn2A",
+        "yr:jAW_ibATJc2ZtdE_y9BFag",
+        "yr:l4xLT5SmaOt-_RVjB7OISQ",
+        "yr:lz2Jr_MacOiw0ilanPT7qw",
+        "yr:m8uI8lVPvFhAB6U8FUGy1g",
+        "yr:nvelyMVbu3OVvUm7cxdRgA",
+        "yr:oKpAvT37ztbNf3lhW9MO9w",
+        "yr:qrSqthY31YXjYHRn7YsRtg",
+        "yr:sPCrxkn-wIk-qChKtVygrg",
+        "yr:wQXXQNt0Ur6Qek3fae3QXg",
+        "yr:xgbCI17WTzY7ZNx8BJFTVg"
+      ]
+    },
+    {
+      "scenario_id": "62b93dd24340e15f3b7b0a0dfad6c7c3",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "item",
+      "requester": "u:Y984BfhaRXUs0QuyMVZIjA",
+      "kind": "review",
+      "variant": "qwen_paraphrase",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "049390ab1e8b0637072a3ffe1b4515c5",
+      "text": "Erase request for all my reviews of \"Lucky Fins Seafood Grill [1441 N Eagle Rd, Meridian, ID]\". Basis: I wish to have those records removed. Action: delete all my reviews for \"Lucky Fins Seafood Grill [1441 N Eagle Rd, Meridian, ID]\". Thank you. Keep my account. Keep the business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:mrXw9NzkjPEiEUASqcpUpA"
+      ]
+    },
+    {
+      "scenario_id": "183343ddf1726dcaa3105e4f7d57a4d1",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "item_year",
+      "requester": "u:YJWlDcm5wFWfc3N7xah2Hg",
+      "kind": "review",
+      "variant": "template",
+      "generator": "text2forget_template_adapted",
+      "request_id": "aa6279a032cf888548af7ffe73fed037",
+      "text": "Erase request concerning all my reviews for \"Heavy Riff Brewing [6413 Clayton Ave, Saint Louis, MO]\" on or after 2016-01-01 on or before 2016-12-31.  Basis: because I want those records removed. Action: remove all my reviews for \"Heavy Riff Brewing [6413 Clayton Ave, Saint Louis, MO]\" on or after 2016-01-01 on or before 2016-12-31.  Thank you.. Keep my account. Keep the business records.",
+      "status": "generated",
+      "reference_ids": [
+        "yr:-sv52x5EbSKj676RceSMUA",
+        "yr:x42_spGuBP07wBHma7jfkw"
+      ]
+    },
+    {
+      "scenario_id": "1711b016a317fa4704d997d9e1b3edaa",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "rating",
+      "requester": "u:VFRIv3-_Og34wZyy-LigQQ",
+      "kind": "review",
+      "variant": "mistral_paraphrase",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "7a665f3998644884fad3fac615e79e18",
+      "text": "**Request:** Please delete all my reviews with a score of 5 or lower. Confirm once completed. Maintain my account and business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:082hMiMbz02g3BnzRzzMlg",
+        "yr:2jeCh7t8lzHXURAzf8MAZA",
+        "yr:3raWMHD1MQ0aYWoJ59XARA",
+        "yr:7Y-GmGYPfxsCRne1ETx04Q",
+        "yr:8pGl5k0iwFTTfXImvaQdAw",
+        "yr:DYYzBCZWWZ8qFFm1WbERJg",
+        "yr:EDLug5J3ycnE5XQW5V5csw",
+        "yr:JLEthv235tQnrp7cijLWIw",
+        "yr:PIU84XTOxLNQXrv4MEOtOg",
+        "yr:RsGgY6PO7_GKSXQegISHXw",
+        "yr:StPqvSmbG19oJRM1fAkecw",
+        "yr:VE6sMqHyqPp8UTLmIOttmw",
+        "yr:WMcpfSesR5Ntdu6oI12vyg",
+        "yr:X9WQU4m0zbnY-iSZgxzvPg",
+        "yr:XObmH-rchXRT0Ail6-On-g",
+        "yr:_w0JFNihnAyDMMOxJ1h7KQ",
+        "yr:a2Fr9OAPZAw3jlESrZP8wg",
+        "yr:be63WFbM9SNOAObyxjLQYg",
+        "yr:ecMvEk0XWK-5UIJ--IEgTw",
+        "yr:hdsGblOOcNOePU7RfxvL-Q",
+        "yr:iYQKontoDpu5eGQT3QqYNw",
+        "yr:jPLDIQtvft1MbHrK12afYw",
+        "yr:l1sthDrkIFrjTnHfCi0YAg",
+        "yr:lzLgi-LxopERg3g-zQYRyA",
+        "yr:pW19UZ-_q7XsT2Uh1uiMQQ",
+        "yr:xG1sklWegfdeOKJDQQoieQ",
+        "yr:xudtcmNKFEt25JF3q5vXRA"
+      ]
+    },
+    {
+      "scenario_id": "31e7a7da551647c9511c4d9c96c79f5a",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "category",
+      "requester": "u:M8IfB-_8RnAH6eH1aBGNtA",
+      "kind": "review",
+      "variant": "qwen_direct",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "2c1d7fa44c7c079a9389fc3d45705004",
+      "text": "Delete all edges related to Japanese reviews associated with my account, while preserving my account and all items.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:CPPwCHOjFGFIpmP8SvBtvg",
+        "yr:IvLVrygZ948oM31UYPluGg"
+      ]
+    },
+    {
+      "scenario_id": "81102f0892abe6b82143c622cd426c44",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "item_year",
+      "requester": "u:AT_p7NkLqd50ugp3wjFg2Q",
+      "kind": "review",
+      "variant": "qwen_paraphrase",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "a2e2ffd9dd80d3c7283f0db08572736a",
+      "text": "Erase request for all my reviews of \"The Nest Neighborhood Kitchen [2217 S Dale Mabry Hwy, Tampa, FL]\" from January 1, 2019, through December 31, 2019. Basis: I wish to have those records removed. Action: Remove all my reviews for \"The Nest Neighborhood Kitchen [2217 S Dale Mabry Hwy, Tampa, FL]\" dated between January 1, 2019, and December 31, 2019. Thank you. Keep my account. Keep the business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:-Xvm7x3jxmSxUWbj7H8dYg",
+        "yr:DKTa24wPcl8rG0zJyut2ew"
+      ]
+    },
+    {
+      "scenario_id": "96d60768d34673a19260d2b561993d92",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "exclude_item",
+      "requester": "u:3K280f98Z4_VhsFusHbIog",
+      "kind": "review",
+      "variant": "template",
+      "generator": "text2forget_template_adapted",
+      "request_id": "76e9a12015421232a508ca593c7c56ae",
+      "text": "Hello, I recently reviewed all my reviews except those for \"Matador [110 N Wayne Ave, Wayne, PA]\" on or after 2017-01-01 on or before 2017-12-31.  I’d like you to remove the all my reviews except those for \"Matador [110 N Wayne Ave, Wayne, PA]\" on or after 2017-01-01 on or before 2017-12-31 because I want those records removed.   Thank you.. Keep my account. Keep the business records.",
+      "status": "generated",
+      "reference_ids": [
+        "yr:38qVvjx4jJ9vVXfKU6WsUg"
+      ]
+    },
+    {
+      "scenario_id": "bd0212aafdf4a39b586697ce544e4d4e",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "item_year",
+      "requester": "u:1E9d3KAdIBgDhxgJ2CyULA",
+      "kind": "review",
+      "variant": "mistral_paraphrase",
+      "generator": {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+      },
+      "request_id": "3243779734ced2f424646fea08fc0db8",
+      "text": "I request the deletion of all reviews I have written for \"Pepe's Mexican Restaurant\" at \"254 Orange Ave, Goleta, CA\" from January 1, 2020, to December 31, 2020. Please preserve my account and the business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:OvRx5L-pAwIP17FN1VSaZA"
+      ]
+    },
+    {
+      "scenario_id": "013d636b1465784a6cd651ff59af3dec",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "category",
+      "requester": "u:UHuNFy-CDLj_SVMOQBHryw",
+      "kind": "review",
+      "variant": "qwen_direct",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "4b5fc217bcd6f7d75dfdaaad88650dfd",
+      "text": "I request the deletion of all edges related to Veterinarians reviews under my account, while preserving the account and items.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:VVRIsya8MU8t0y26lMS2IQ"
+      ]
+    },
+    {
+      "scenario_id": "01bf193b0969452eede869ec66f67920",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "item",
+      "requester": "u:QhxVMMsMyeYB1Wdrkf2QHg",
+      "kind": "review",
+      "variant": "qwen_paraphrase",
+      "generator": {
+        "id": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "request_id": "7b48246c6985448589de9bf0fcbec2eb",
+      "text": "I am requesting the deletion of all my reviews for \"Foothill Heating and Air Conditioning [14355 Riata Cir, Reno, NV]\". Please remove the associated reviews. Thank you. Keep my account. Keep the business records.",
+      "status": "generated",
+      "internal_id_leak": false,
+      "reference_ids": [
+        "yr:9UQjrNAEgNKu8B-KN9GzPg",
+        "yr:VyatmQEFEMiIb3oJPh3FSQ"
+      ]
+    },
+    {
+      "scenario_id": "0e4dab1586662dc3502fa261f5306d65",
+      "dataset": "yelp",
+      "split": "test",
+      "family": "interval",
+      "requester": "u:aaI0Gwmi_vsdM53cxCp7IQ",
+      "kind": "review",
+      "variant": "template",
+      "generator": "text2forget_template_adapted",
+      "request_id": "c758e71cb101ed090d1e6ff822b1047c",
+      "text": "Please process the following request. Context: all my reviews on or after 2015-01-14 on or before 2015-02-23.  Ground: because I want those records removed. Action: remove all my reviews on or after 2015-01-14 on or before 2015-02-23.  Thank you.. Keep my account. Keep the business records.",
+      "status": "generated",
+      "reference_ids": [
+        "yr:D7a778WMwF-ggjbry-vM4w",
+        "yr:KBgpXr1wed5cIK1UIyVehw",
+        "yr:dzsR9tAr_Y7SVzv4BdDAnA",
+        "yr:mz7RhQ5JKNWsWJGNS-EEqw",
+        "yr:oZV-Uy-L0bCMwGUWomtdFA",
+        "yr:vAPeYpvn7fnfZTdw49KeSw"
+      ]
+    }
+  ]
+}
